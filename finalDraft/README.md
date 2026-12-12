@@ -17,6 +17,7 @@
 [![Break It! Demo Walkthrough](https://img.youtube.com/vi/yiKYcU4-W7c/0.jpg)](https://www.youtube.com/watch?v=YyiKYcU4-W7c)
 
 *Click the thumbnail above to watch the full app walkthrough and MVVM code explanation on YouTube.*
+
 ---
 
 ## Key Features
