@@ -14,7 +14,7 @@
 
 ## Demo Walkthrough
 
-> **[Watch the Video Walkthrough on YouTube](https://youtu.be/yiKYcU4-W7c)** *(Replace `#` with your unlisted/public YouTube presentation link)*
+> **[Watch the Video Walkthrough on YouTube](https://youtu.be/yiKYcU4-W7c)** 
 
 ---
 
