@@ -1,4 +1,4 @@
-# Break It! — iOS QA & Security Heuristic Suite
+# Break It! — QA and Test Engineer Companion App
 
 **Author:** Erick Ramos  
 **Course:** CIS 137 — iOS App Development with Swift & SwiftUI (Fall 2026)  
